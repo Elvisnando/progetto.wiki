@@ -20,3 +20,5 @@ Utilizzo di un gruppo Slack per la comunicazione tra i vari componenti del proge
 Si è pensato che io sviluppo in primis su master, la pagina index alla quale accedere al server con google gmail, fatto ciò il programmatore y crea un branch login, e sviluppa il sistema di login, io nel branch devfunz creo il sistema di inserimento note e i file html ed ejs di risposta, e poi il programmatore x apre un nuovo brach frontdev, per poi creare UI.
 Una volta finita questa fase si si fa una merge su master di tutte e tre, per creare la prima release, poi si dirama il progetto di nuovo in 3 parti e si implementano le ultime funzioni, io creo la pagina di visualizzazione note ed invio email per amministratori, Y vede se è necessario implementare un db per il salvataggio di tutti i file o utilizzare file XML, X continua la sviluppo del UI, per arrivare alla 2 release.
 
+https://waffle.io/Elvisnando/progetto
+
