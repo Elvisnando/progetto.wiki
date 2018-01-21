@@ -14,5 +14,7 @@ Api create:
 
 * Visualizza note per amministratori 
 
+Server node js, con utilizzo EJS. Per la UI utilizzo di  bootstrap
+
 
 
